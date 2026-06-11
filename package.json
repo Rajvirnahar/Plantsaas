@@ -1,0 +1,16 @@
+{
+  "name": "leaflog",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=frontend\" \"npm run dev --workspace=server\"",
+    "start:server": "npm run start --workspace=server",
+    "install:all": "npm install && npm install --workspace=frontend && npm install --workspace=server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "workspaces": [
+    "frontend",
+    "server"
+  ]
+}
